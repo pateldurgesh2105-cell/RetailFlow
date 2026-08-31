@@ -1,6 +1,11 @@
-# RetailFlow — E-commerce Data Engineering Pipeline
+# RetailFlow
 
-RetailFlow is a fresher-friendly, end-to-end Data Engineering project that simulates a daily e-commerce data platform.
+RetailFlow is an end-to-end data engineering project designed to process, validate, transform, and analyze retail transaction data.
+The project demonstrates how raw retail data can be converted into reliable, analysis-ready datasets using Python, SQL, PostgreSQL, and workflow orchestration. It also includes an interactive Streamlit dashboard for monitoring key business metrics.
+
+## 🚀 Live Dashboard
+
+[Open RetailFlow Dashboard](https://retailflow-bhdabjpwcznmwdf3uuuwko.streamlit.app/)# RetailFlow — E-commerce Data Engineering Pipeline
 
 ## Business Problem
 An e-commerce company receives customer, product, order, payment, and return data. The platform must validate, transform, incrementally load, and expose reliable analytics data.
