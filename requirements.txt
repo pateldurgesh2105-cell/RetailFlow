@@ -2,3 +2,6 @@ pandas>=2.2,<3
 SQLAlchemy>=2.0,<3
 psycopg2-binary>=2.9,<3
 pytest>=8,<9
+streamlit
+plotly
+pandas
